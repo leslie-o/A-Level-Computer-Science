@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.34916.146
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SLR7 Task 13", "SLR7 Task 13.csproj", "{2F4F85B7-1A6C-4574-B33A-10BE3B1C5772}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{2F4F85B7-1A6C-4574-B33A-10BE3B1C5772}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2F4F85B7-1A6C-4574-B33A-10BE3B1C5772}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2F4F85B7-1A6C-4574-B33A-10BE3B1C5772}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2F4F85B7-1A6C-4574-B33A-10BE3B1C5772}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {0A35C765-431F-428B-B01D-1BA4A4E9C1CE}
+	EndGlobalSection
+EndGlobal
